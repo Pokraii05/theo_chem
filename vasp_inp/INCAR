@@ -1,0 +1,41 @@
+# Precision settings 
+PREC = accurate
+ENCUT = 320	# PW Basis set
+EDIFF = 1E-06	# SCF convergence
+EDIFFG = -5E-02	# Force convergence (for any optimizations)
+LREAL = Auto    
+ISYM = 0        # symmetry off
+ISPIN = 1       # 1: restricted, 2: unrestricted
+
+# Dispersion correction
+IVDW = 13       # 12: D3-BJ, 13: D4
+
+# SCF settings
+ALGO = Fast
+NELM = 100	# Maximum number of SCF steps
+NELMIN = 5
+NELMDL = -15
+ISMEAR = 0      # 0: Semiconductors, 1: Metals
+SIGMA = 0.03    # 0.03: Semiconductors, 0.2: Metals
+
+# Parallelization
+NCORE = 8	# Number of cores per band
+KPAR = 1	# Number of K-Points handled in parallel
+NSIM = 1
+
+# Geometry optimization (with vtst tools)
+IBRION = 3 
+IOPT = 2 	# 1: LBFGS, 2: CG, 7: FIRE
+POTIM = 0 
+NSW = 10000	# Maximum number of optimization steps
+
+# Mixing parameter
+AMIX   = 0.2
+BMIX   = 0.0001
+MAXMIX = 30
+
+# Output parameter
+NWRITE = 2
+LWAVE = F
+LCHARG = F
+
