@@ -1,0 +1,10 @@
+<Dec13-2026> <14:44:20>  AMS 2026.108  RunTime: Dec13-2026 14:44:20  ShM Nodes: 1  Procs: 1
+<Dec13-2026> <14:44:20>  Calculation on initial geometry ...
+<Dec13-2026> <14:44:20>  Starting inertial relaxation ...
+<Dec13-2026> <14:44:20>  FIRE Step   Conv?         Energy    maxForce      maxVel         Power      dt   alpha
+<Dec13-2026> <14:44:20>  ======================================================================================
+<Dec13-2026> <14:44:20>          1   -----       0.563548    0.000824    0.000000    0.00000000  0.2500  0.1000
+<Dec13-2026> <14:44:20>          2   EGgSs       0.563547    0.000811    0.000054    0.00000002  0.2500  0.1000
+<Dec13-2026> <14:44:20>  Geometry optimization converged
+<Dec13-2026> <14:44:20>  NORMAL TERMINATION
+NORMAL TERMINATION
